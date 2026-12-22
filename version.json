@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.7.2",
-  "url": "https://github.com/markosbin4u/salawati/releases/download/v1.7.2/salawati-1.7.2.apk",
-  "notes": "1.7.2: تصليح صوت عبد الباسط والمؤذنين الجدد، شاشة القبلة بالعربية، وإزالة الوصف تحت صوت المؤذن.",
-  "sha256": "0dc9a99e6674a97e50ac972bc440cdc6a2fd1198698b7e0106ce8e1d71468c09"
+  "versionCode": 12,
+  "versionName": "1.8.0",
+  "url": "https://github.com/markosbin4u/salawati/releases/download/v1.8.0/salawati-1.8.0.apk",
+  "notes": "1.8.0: إزالة القبلة، تحسين الشكل، وتنبيه تحديث عند فتح التطبيق.",
+  "sha256": "5a13a3f1ddc1eefbfbfa6ae7bc7e480fce49ee9e7f169d937fac909661636b97"
 }
