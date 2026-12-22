@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.8.0",
-  "url": "https://github.com/markosbin4u/salawati/releases/download/v1.8.0/salawati-1.8.0.apk",
-  "notes": "1.8.0: إزالة القبلة، تحسين الشكل، وتنبيه تحديث عند فتح التطبيق.",
-  "sha256": "5a13a3f1ddc1eefbfbfa6ae7bc7e480fce49ee9e7f169d937fac909661636b97"
+  "versionCode": 13,
+  "versionName": "2.0.0",
+  "url": "https://github.com/markosbin4u/salawati/releases/download/v2.0.0/salawati-2.0.0.apk",
+  "notes": "2.0.0: أكبر تحديث. ديزاين جديد للرئيسية والقرآن والإعدادات، أنيميشن ناعمة، أصوات للتطبيق، وأداء محسّن.",
+  "sha256": "8f4083ad36cb314fd1ab38214410a7eb4e475ac412a2b6a69264c5d5bb2ead33"
 }
