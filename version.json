@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "2.0.2",
-  "url": "https://github.com/markosbin4u/salawati/releases/download/v2.0.2/salawati-2.0.2.apk",
-  "notes": "2.0.2: أصوات تطبيق جديدة من Mixkit (نقرة، جرس، عدّ، قلب صفحة).",
-  "sha256": "3a5ee96fd7cc3c4c9c73d31e66f4f7f4ad15e9bdf40dd5c4ddc0c5452e13cd85"
+  "versionCode": 16,
+  "versionName": "2.0.3",
+  "url": "https://github.com/markosbin4u/salawati/releases/download/v2.0.3/salawati-2.0.3.apk",
+  "notes": "2.0.3: إزالة أصوات الواجهة كلياً. الأذان يبقى كما هو.",
+  "sha256": "ff9906a92cf555f01102091e30f528d398f391e074b62a7a3b5b004120287170"
 }
