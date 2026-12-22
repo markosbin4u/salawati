@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.7",
-  "url": "https://github.com/markosbin4u/salawati/releases/download/v1.7/salawati-1.7.apk",
-  "notes": "تحديث 1.7: تصليح صوت أذان عبد الباسط، إزالة الوصف تحت أسماء المؤذنين، تنبيه قبل الأذان (5/10/15 دقيقة)، تحديد لكل صلاة أذان كامل أو تنبيه أو إيقاف، شاشة القبلة، وتنبيهات رمضان والأيام البيض والأعياد ويوم عرفة.",
-  "sha256": "f04b3e11083333d8fc8dd3eb965219d2867b638cd9dfe7f231363181d45100a3"
+  "versionCode": 10,
+  "versionName": "1.7.1",
+  "url": "https://github.com/markosbin4u/salawati/releases/download/v1.7.1/salawati-1.7.1.apk",
+  "notes": "1.7.1: التحديث التلقائي صار شغال من GitHub، مع تصليح أذان عبد الباسط، تنبيه قبل الأذان، تحديد الأذان لكل صلاة، القبلة، وتنبيهات المناسبات.",
+  "sha256": "7a73da276a782268a3a015bb3826fc2f3432df3862be6f1982c186d6bf0315d9"
 }
