@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "3.0.2",
-  "url": "https://github.com/markosbin4u/salawati/releases/download/v3.0.2/salawati-3.0.2.apk",
-  "notes": "3.0.2: تحديث كبير للتصميم في كل الشاشات، وضع ليلي جديد، وإصلاحات في الأرقام واتجاه النص.",
-  "sha256": "e7ba43a085289a48d412d3a121818e0ab4cc1367c3e80ccbd66ed403943faade"
+  "versionCode": 20,
+  "versionName": "3.0.3",
+  "url": "https://tmpfiles.org/dl/1798017827.d2e5cc8c71bf8b0d/wSAv4Y18qwXk/salawati-3.0.3.apk",
+  "notes": "3.0.3: إضافة تنقل بين الأذكار في شاشة التفاصيل (السابق/التالي) داخل نفس القائمة، مع تعطيل الأزرار في البداية/النهاية.",
+  "sha256": "ed98f4fc3c1d43fe37fb753b8f5603279a009515a5349b32ea56227de45569e7"
 }
