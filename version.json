@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "3.0.4",
-  "url": "https://github.com/markosbin4u/salawati/releases/download/v3.0.4/salawati-3.0.4.apk",
-  "notes": "3.0.4: تنقل بالسحب في تفاصيل الذكر، تنظيف التصميم، إصلاح تباعد الإعدادات، وإضافة أدعية وأذكار جديدة.",
-  "sha256": "013efd8991ab3676c4003eb63c975879022c35556bd96a068010457741e65de5"
+  "versionCode": 22,
+  "versionName": "3.0.5",
+  "url": "https://github.com/markosbin4u/salawati/releases/download/v3.0.5/salawati-3.0.5.apk",
+  "notes": "3.0.5: إصلاح تباين الوضع الليلي في تفاصيل الذكر، تحسين مؤشر الموضع وتلميح السحب، توازن المساحات، تحسين بطاقة النص، إصلاح تباين زر تجربة الإشعار وترتيب الفجر/العشاء.",
+  "sha256": "4aa12cde580ec14b7afb8a52112f4f877bfe3ebce4a45ebefe531134a5e68ade"
 }
