@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "3.0.5",
-  "url": "https://github.com/markosbin4u/salawati/releases/download/v3.0.5/salawati-3.0.5.apk",
-  "notes": "3.0.5: إصلاح تباين الوضع الليلي في تفاصيل الذكر، تحسين مؤشر الموضع وتلميح السحب، توازن المساحات، تحسين بطاقة النص، إصلاح تباين زر تجربة الإشعار وترتيب الفجر/العشاء.",
-  "sha256": "4aa12cde580ec14b7afb8a52112f4f877bfe3ebce4a45ebefe531134a5e68ade"
+  "versionCode": 23,
+  "versionName": "3.0.6",
+  "url": "https://github.com/markosbin4u/salawati/releases/download/v3.0.6/salawati-3.0.6.apk",
+  "notes": "نسخة اختبار لنظام التحديث. لا تغييرات.",
+  "sha256": "12c0296bd592a8fc2f591ccd235ba7ec563d3db856854d9217a32049aa156b3f"
 }
