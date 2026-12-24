@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "4.0.1",
-  "url": "https://github.com/markosbin4u/salawati/releases/download/v4.0.1/salawati-4.0.1.apk",
-  "notes": "تحديث 4.0.1: قارئ قرآن أهدأ بشريط علوي صغير ووضع قراءة نظيف، حلقة تقدّم للختمة مع زر متابعة، وإعدادات مرتبة بأيقونات مرسومة. إصلاحات تصميم وتحسين الأداء. كل الميزات محفوظة.",
-  "sha256": "878fd44cc60eab32779e1fc079b5f10e705132eb418921a2ec3e493c86503406"
+  "versionCode": 32,
+  "versionName": "4.1.0",
+  "url": "https://github.com/markosbin4u/salawati/releases/download/v4.1.0/salawati-4.1.0.apk",
+  "notes": "تحديث 4.1.0: تصميم أوضح للواجهة، رئيسية أوسع مع حلقة عد أكبر، شريط تنقل سفلي عائم، وإعدادات مرتبة بتباعد أكبر. كل الميزات محفوظة.",
+  "sha256": "45a5a22df7334d5db4d46f8681ab654e23b749929b7c5c368343403c0ff3cd66"
 }
