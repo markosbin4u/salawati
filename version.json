@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "3.0.6",
-  "url": "https://github.com/markosbin4u/salawati/releases/download/v3.0.6/salawati-3.0.6.apk",
-  "notes": "نسخة اختبار لنظام التحديث. لا تغييرات.",
-  "sha256": "12c0296bd592a8fc2f591ccd235ba7ec563d3db856854d9217a32049aa156b3f"
+  "versionCode": 30,
+  "versionName": "4.0.0",
+  "url": "https://github.com/markosbin4u/salawati/releases/download/v4.0.0/salawati-4.0.0.apk",
+  "notes": "تحديث 4.0.0: تصميم جديد أهدأ وأجمل، شاشة رئيسية بحلقة عدّ تنازلي للصلاة القادمة، شريط تنقل سفلي جديد، بطاقات صلوات أوضح، ووضع ليلي بتباين أفضل. كل الميزات محفوظة.",
+  "sha256": "5a7585bac3fa5e910ec61711d13ec707d021a5f9c488c0bc5adfb76826fad691"
 }
