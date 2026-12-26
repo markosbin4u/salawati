@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "4.6.0",
-  "url": "https://github.com/markosbin4u/salawati/releases/download/v4.6.0/salawati-4.6.0.apk",
-  "notes": "تحديث 4.6.0: رجوع لتصميم 4.1.0 القديم. شريط سفلي عائم أبيض، بطاقات صلوات كبيرة بأيقونات ملوّنة، كروت أذكار، حلقة تقدم للختم، وإعدادات مجمّعة. كل الميزات محفوظة.",
-  "sha256": "2a8978c358d9d05b67fe7876236f14a6bcda502ef658df6318a989758f189afb"
+  "versionCode": 38,
+  "versionName": "4.7.0",
+  "url": "https://github.com/markosbin4u/salawati/releases/download/v4.7.0/salawati-4.7.0.apk",
+  "notes": "تحديث 4.7.0: رجوع كامل إلى نسخة 4.1.0 نفسها. الشكل والسلوك مطابقان لـ 4.1.0، تغيّر رقم الإصدار فقط ليصل التحديث. الإصلاحات الصغيرة تُضاف في تحديث لاحق.",
+  "sha256": "2e7c1d1fa9a51e71ef0a2dec30adbf2b073c8a6a2eef11285f8e6eb2288eb12a"
 }
